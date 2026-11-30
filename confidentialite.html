@@ -22,197 +22,214 @@
 <body>
 
 <h1>Pirate Zéro — Politique de confidentialité</h1>
-<p class="date">Dernière mise à jour : 1er septembre 2026.</p>
+<p class="date">Dernière mise à jour : 30 novembre 2026.</p>
 
 <p><strong>Pirate Zéro est un jeu d'entraînement aux tables de multiplication
 destiné aux enfants. Il ne demande aucun compte, aucune inscription, aucune
-adresse électronique, et il fonctionne entièrement hors ligne.</strong></p>
+adresse électronique. Il se joue hors ligne ; seules les fonctions en ligne
+décrites ci-dessous utilisent Internet, et un parent peut toutes les couper.</strong></p>
 
 <h2>Ce que l'application ne collecte pas</h2>
-<p>Aucun prénom, nom, âge, date de naissance, adresse électronique, numéro de
-téléphone, photo, contact, position géographique, identifiant publicitaire ni
-identifiant d'appareil. L'application ne contient aucune publicité, aucun achat
-intégré, aucun outil de mesure d'audience et aucun réseau tiers. Elle ne
-contient aucun champ de saisie de texte libre.</p>
+<p>Aucun prénom réel, nom, âge, date de naissance, adresse électronique, numéro de
+téléphone, photo prise par l'appareil photo, contact, position géographique,
+identifiant publicitaire ni identifiant matériel de l'appareil. L'application ne
+contient aucune publicité, aucun outil de mesure d'audience et aucun réseau
+publicitaire.</p>
 
 <h2>Ce qui reste sur l'appareil</h2>
-<p>La progression du joueur — niveaux atteints, résultats par table de
-multiplication, objets obtenus, réglages — est enregistrée <strong>uniquement
-dans l'espace privé de l'application sur l'appareil</strong>. Elle n'est jamais
-transmise. <strong>Désinstaller l'application l'efface définitivement.</strong></p>
+<p>La progression du joueur — niveaux atteints, résultats par table, objets
+obtenus, réglages — est enregistrée dans l'espace privé de l'application sur
+l'appareil. <strong>Désinstaller l'application l'efface définitivement.</strong></p>
 
-<h2>Le classement en ligne — facultatif, et désactivable</h2>
-<p>Si, et seulement si, le classement en ligne est activé (interrupteur
-« Pour les parents » dans les réglages), l'application transmet à son propre
-serveur, au moment où une partie du mode « Léviathan » se termine :</p>
+<h2>Achats</h2>
+<p>L'application propose des <strong>achats intégrés</strong> : le jeu complet,
+et des éléments d'apparence (voiles, peintures de navire). Le paiement est
+entièrement traité par <strong>Google Play</strong> (ou l'App Store) : nous ne
+recevons ni nom, ni adresse, ni moyen de paiement. L'application garde sur
+l'appareil la confirmation d'achat que Google Play lui remet, pour savoir ce qui
+est débloqué. Les achats sont protégés par les contrôles parentaux du magasin.</p>
+<p><strong>« J'ai un code »</strong> : si un code est saisi, il est envoyé à notre
+serveur avec un identifiant tiré au hasard pour cet appareil, afin de vérifier
+qu'il n'a servi qu'une fois.</p>
+
+<h2>Les fonctions en ligne — activées par défaut, désactivables</h2>
+<p>Un interrupteur <strong>« En ligne et contact »</strong>, dans les réglages,
+commande tout ce qui suit. Coupé, plus rien de ce qui est décrit dans cette
+section ne quitte l'appareil. Allumé, l'application échange avec son propre
+serveur :</p>
 
 <table>
   <tr><th>Donnée</th><th>Ce que c'est</th></tr>
-  <tr><td><code>uuid</code></td>
-      <td>Seize octets tirés au hasard à la première ouverture. Aucun lien avec
-      l'appareil ni avec une personne : deux installations sur le même
-      téléphone donnent deux valeurs différentes.</td></tr>
+  <tr><td>Identifiant aléatoire</td>
+      <td>Seize octets tirés au hasard pour chaque profil de joueur. Aucun lien
+      avec l'appareil ni avec une personne. Les classements publics n'affichent
+      jamais cet identifiant, seulement une empreinte qui ne permet pas de le
+      retrouver.</td></tr>
+  <tr><td>Pseudo</td>
+      <td>Le seul nom que voient les autres joueurs. Il est tiré au sort dans
+      des listes de mots fournies avec le jeu, ou choisi par le joueur (3 à 16
+      caractères). Un pseudo choisi est <strong>filtré</strong> par
+      l'application et par le serveur (lettres, chiffres et espaces seulement,
+      sans liens ni mots grossiers). Il est <strong>visible des autres
+      joueurs</strong> dans les classements et les équipages. Chaque joueur peut
+      masquer le pseudo d'un autre sur son téléphone, ou le signaler.</td></tr>
   <tr><td>Nom de pirate</td>
-      <td>Trois nombres désignant des mots dans des listes fournies avec le jeu
-      (par exemple « Capitaine Barbe-Rousse »). Le joueur ne peut pas écrire de
-      texte : il choisit parmi des mots existants.</td></tr>
+      <td>Trois numéros désignant des mots dans des listes du jeu ; il remplace
+      à l'écran un pseudo qu'on a masqué.</td></tr>
   <tr><td>Pavillon</td>
-      <td>Le drapeau choisi par le joueur dans une liste. C'est une décoration
-      choisie librement, <strong>pas une localisation</strong> : elle n'est ni
-      mesurée ni déduite.</td></tr>
-  <tr><td>Score et palier</td><td>Le résultat de la partie.</td></tr>
+      <td>Le drapeau choisi dans une liste. C'est une décoration choisie
+      librement, pas une localisation : elle n'est ni mesurée ni déduite.</td></tr>
+  <tr><td>Scores</td><td>Le résultat des combats contre les boss du classement.</td></tr>
+  <tr><td>Équipage</td>
+      <td>Un code aléatoire de six caractères, que les joueurs se transmettent
+      en dehors du jeu ou par un lien d'invitation. Un équipage réunit au plus
+      20 joueurs ; ils voient les noms, les navires et les résultats des
+      affrontements entre eux. Il n'existe <strong>aucune messagerie</strong>.</td></tr>
+  <tr><td>Navire et renforts</td>
+      <td>Des numéros désignant des pièces du jeu, et les membres de l'équipage
+      choisis comme renforts.</td></tr>
+  <tr><td>Affrontements entre membres d'un équipage</td>
+      <td>Gagné ou perdu, étoiles, durée, jour.</td></tr>
+  <tr><td>Journal de progression</td>
+      <td>Une ligne de nombres et de mots du jeu par partie : niveau, durée,
+      bonnes réponses et erreurs, temps de réponse, résultat, or et expérience
+      gagnés, calculs manqués (par exemple « 7x8 »), langue et version du jeu.
+      Il sert à savoir si le jeu est trop dur, trop lent, ou s'il fait vraiment
+      progresser. Aucun texte écrit par le joueur.</td></tr>
   <tr><td>Horodatage et signature</td>
-      <td>Servent uniquement à écarter les scores fabriqués.</td></tr>
-  <tr><td>Code d'équipage</td>
-      <td>Présent seulement si le joueur a rejoint un équipage. C'est un code
-      aléatoire, transmis entre joueurs en dehors du jeu.</td></tr>
+      <td>Servent uniquement à écarter les envois fabriqués.</td></tr>
 </table>
 
-<p>Ces données servent <strong>exclusivement</strong> à afficher un classement.
-Elles ne sont ni vendues, ni partagées, ni utilisées à des fins publicitaires,
-ni recoupées avec quoi que ce soit d'autre.</p>
+<p>Ces données servent <strong>exclusivement</strong> à faire fonctionner les
+classements, les équipages et à améliorer le jeu. Elles ne sont ni vendues, ni
+partagées, ni utilisées à des fins publicitaires.</p>
+<p>Le serveur est hébergé par <strong>Cloudflare</strong>, qui voit l'adresse IP
+de l'appareil pour acheminer chaque échange et limiter les abus ; le jeu ne
+l'enregistre pas.</p>
 
-<h2>Le journal de progression — pour améliorer le jeu</h2>
-<p>Le même interrupteur commande une seconde transmission : à la fin de chaque
-partie, l'application envoie au même serveur une ligne de <strong>nombres</strong>
-décrivant cette partie. Elle sert à savoir si le jeu est trop dur, trop lent, ou
-s'il apprend vraiment quelque chose.</p>
-<p>Ce qui part : l'identifiant aléatoire ci-dessus, le numéro de la partie et le
-nombre de jours depuis l'installation, sa durée, le temps passé en animation, le
-temps de réponse médian, le nombre de bonnes réponses et d'erreurs, le niveau
-joué et le niveau le plus haut atteint, le résultat, et quel bouton a été appuyé
-ensuite (« suivant », « la carte », « revanche », ou rien).</p>
-<p><strong>Ce qui ne part pas :</strong> aucun texte, aucun prénom, aucun âge,
-aucune date de naissance, aucune position, aucun identifiant d'appareil, aucun
-identifiant publicitaire, aucun modèle de téléphone. Ces données ne sont ni
-vendues, ni partagées, ni utilisées à des fins publicitaires.</p>
-<p>L'identifiant est propre à <strong>chaque profil de joueur</strong> : sur un
-téléphone partagé par plusieurs enfants, rien ne relie leurs journaux entre eux.</p>
-
-<h2>Signaler un problème — pendant la phase de test</h2>
-<p>Pendant la phase de test fermé, un bouton « ✉ » permet d'envoyer
-un signalement à l'auteur. Il contient quatre cases à cocher (« Bug », « À améliorer », « Idée », « Autre »), une
-<strong>photo de l'écran</strong> prise au moment de l'appui, le contexte
-technique (écran, niveau, version, langue, modèle d'appareil, dernier
-avertissement du moteur) et, facultativement, <strong>un texte écrit par la
-personne</strong>.</p>
-<p>Ce texte est le seul contenu écrit que l'application transmette. Il part
-<strong>vers l'auteur seul</strong> : il n'est jamais réaffiché à un autre
-joueur, il n'existe ni fil de discussion, ni profil public, ni destinataire
-autre que l'auteur. Un avertissement s'affiche au-dessus du champ : « n'écris
-pas ton nom ni ton adresse ».</p>
-<p><strong>Ce bouton disparaîtra à la fin de la phase de test</strong>, et avec
-lui toute possibilité d'écrire du texte dans l'application.</p>
-<p>Un signalement n'est envoyé que si la personne appuie sur « Envoyer ». Sans
-cet appui, rien ne quitte l'appareil.</p>
+<h2>Signaler un problème ou un pseudo</h2>
+<p>Un bouton « ✉ » permet d'envoyer un signalement : une des quatre cases
+(« Bug », « À améliorer », « Idée », « Autre »), une <strong>photo de l'écran du
+jeu</strong> prise au moment de l'appui, et le contexte technique (écran, niveau,
+version, langue, modèle d'appareil, dernier avertissement du moteur de jeu).
+Aucun texte ne peut y être écrit.</p>
+<p>Signaler le pseudo d'un autre joueur envoie l'identifiant de ce joueur et le
+pseudo affiché, rien d'autre. Un pseudo signalé et jugé inadapté est effacé.</p>
+<p>Un signalement n'est envoyé que si la personne appuie sur « Envoyer ».</p>
 
 <h2 id="effacer">Effacer ses données</h2>
-<p>Deux gestes suffisent, et aucun ne demande de nous écrire :</p>
 <ul>
-  <li><strong>« Nouveau pirate »</strong>, dans le jeu : un nouvel identifiant
-  est tiré, et l'ancienne ligne du classement, devenue orpheline, disparaît.</li>
   <li><strong>Désinstaller l'application</strong> : tout ce qui est sur
   l'appareil est effacé.</li>
+  <li><strong>« Nouveau pirate »</strong>, dans le jeu : un nouvel identifiant
+  est tiré. L'ancienne ligne n'est plus reliée à l'appareil, mais elle reste sur
+  le serveur jusqu'à une demande d'effacement.</li>
 </ul>
 <p><strong>Demander la suppression par écrit.</strong> Écrivez à
-<code>contact@grignottegames.com</code> en indiquant le <strong>nom de pirate</strong>
-affiché dans le jeu. Nous supprimons alors, <strong>sous 30 jours</strong>, tout ce
-que le serveur détient pour ce joueur : sa ligne de classement, ses lignes de
-journal de progression, et ses signalements avec leurs photos d'écran.</p>
-<p><strong>Ce qui est conservé, et pour combien de temps.</strong> Tant qu'aucune
-demande n'est faite, ces lignes restent sur le serveur : elles sont la mémoire du
-classement et de la mesure. Elles ne contiennent ni nom, ni adresse, ni âge, ni
-position — seulement un identifiant tiré au hasard. Rien n'est transmis à un tiers.</p>
+<code>contact@grignottegames.com</code> en indiquant le <strong>pseudo</strong>
+affiché dans le jeu. Nous supprimons alors, <strong>sous 30
+jours</strong>, tout ce que le serveur détient pour ce joueur : sa ligne de
+classement, ses scores, son équipage, ses affrontements, son journal de
+progression et ses signalements avec leurs photos d'écran.</p>
+<p><strong>Ce qui est conservé.</strong> Tant qu'aucune demande n'est faite, ces
+lignes restent sur le serveur : elles sont la mémoire des classements et de la
+mesure. Les affrontements de plus de 90 jours sont effacés automatiquement.</p>
 
 <h2>Enfants</h2>
-<p>Cette application s'adresse aux enfants. Elle n'a aucune communication entre joueurs, aucune publicité et aucun achat. Le seul texte qu'une personne puisse écrire est le signalement décrit plus haut : il part vers l'auteur seul, n'est jamais réaffiché à quiconque, et disparaîtra à la fin de la phase de test. L'interrupteur du classement en ligne est prévu pour
-être utilisé par un parent.</p>
+<p>Cette application s'adresse aux enfants. Elle ne contient ni publicité ni
+messagerie. Les seuls échanges entre joueurs sont les classements, les équipages
+formés par code et leurs affrontements, où chacun ne voit que des pseudos et des
+résultats. Les achats passent par le magasin et ses
+contrôles parentaux. L'interrupteur « En ligne et contact » est prévu pour être
+utilisé par un parent.</p>
 
 <h2>Contact</h2>
-<p><!-- METTRE ICI L'ADRESSE DE CONTACT PUBLIQUE, celle de la fiche Play Store -->
-<code>contact@grignottegames.com</code></p>
+<p><code>contact@grignottegames.com</code></p>
 
 <hr>
 
 <div class="en" lang="en">
 <h1>Pirate Zéro — Privacy Policy</h1>
-<p class="date">Last updated: 1 September 2026.</p>
+<p class="date">Last updated: 30 November 2026.</p>
 
 <p><strong>Pirate Zéro is a multiplication-tables practice game for children.
-It requires no account, no sign-up and no email address, and it works entirely
-offline.</strong></p>
+It requires no account, no sign-up and no email address. It plays offline; only
+the online features described below use the Internet, and a parent can switch
+them all off.</strong></p>
 
 <h2>What the app does not collect</h2>
-<p>No first name, surname, age, date of birth, email address, phone number,
-photo, contacts, location, advertising identifier or device identifier. The app
-contains no advertising, no in-app purchases, no analytics and no third-party
-networks. It has no free-text input field of any kind.</p>
+<p>No real first name, surname, age, date of birth, email address, phone number,
+camera photo, contacts, location, advertising identifier or hardware device
+identifier. The app contains no advertising, no analytics and no ad network.</p>
 
 <h2>What stays on the device</h2>
-<p>Player progress — levels, per-table results, items, settings — is stored
-<strong>only in the app's private storage on the device</strong> and is never
-transmitted. <strong>Uninstalling the app erases it permanently.</strong></p>
+<p>Player progress — levels, per-table results, items, settings — is stored in
+the app's private storage on the device. <strong>Uninstalling the app erases it
+permanently.</strong></p>
 
-<h2>The online leaderboard — optional, and switchable off</h2>
-<p>If, and only if, the online leaderboard is enabled (the "For parents" switch
-in the settings), the app sends to its own server, when a "Leviathan" run ends:
-a random 16-byte identifier generated on first launch and unrelated to the
-device or to any person; three numbers pointing at words in word lists shipped
-with the game (the pirate name — the player cannot type text); the flag the
-player picked from a list (a freely chosen decoration, <strong>not a
-location</strong>, which is never measured or inferred); the score and tier; a
-timestamp and a signature used only to reject forged scores; and a crew code if
-the player joined a crew.</p>
-<p>This data is used <strong>solely</strong> to display a leaderboard. It is
-never sold, shared, used for advertising, or combined with anything else.</p>
+<h2>Purchases</h2>
+<p>The app offers <strong>in-app purchases</strong>: the full game, and cosmetic
+items (sails, ship paint). Payment is handled entirely by <strong>Google
+Play</strong> (or the App Store): we receive no name, address or payment method.
+The app keeps on the device the purchase confirmation Google Play hands it, to
+know what is unlocked. Purchases are covered by the store's parental controls.</p>
+<p><strong>"I have a code"</strong>: a code typed there is sent to our server with
+a random identifier for this device, to check that it is used only once.</p>
 
-<h2>The progress log — to improve the game</h2>
-<p>The same switch controls a second transmission: at the end of each game, the
-app sends the same server one line of <strong>numbers</strong> describing that
-game. It is used to find out whether the game is too hard, too slow, or whether
-it actually teaches anything.</p>
-<p>What is sent: the random identifier above, the game's number and the number of
-days since installation, its duration, the time spent in animation, the median
-answer time, the counts of correct and wrong answers, the level played and the
-highest level reached, the outcome, and which button was pressed next ("next",
-"the map", "rematch", or nothing).</p>
-<p><strong>What is not sent:</strong> no text, no first name, no age, no date of
-birth, no location, no device identifier, no advertising identifier, no phone
-model. This data is never sold, shared, or used for advertising.</p>
-<p>The identifier belongs to <strong>each player profile</strong>: on a phone
-shared by several children, nothing links their logs to one another.</p>
+<h2>Online features — on by default, can be switched off</h2>
+<p>An <strong>"Online and contact"</strong> switch in the settings controls
+everything below. Off, nothing described in this section leaves the device. On,
+the app exchanges with its own server: a random 16-byte identifier per player
+profile (public leaderboards never show it, only a fingerprint it cannot be
+recovered from); a <strong>nickname</strong>, the only name other players see,
+drawn at random from word lists shipped with the game or chosen by the player
+(3 to 16 characters, <strong>filtered</strong> by the app and the server:
+letters, digits and spaces only, no links, no rude words), <strong>visible to
+other players</strong> in leaderboards and crews (any player can hide another
+player's nickname on their own phone, or report it); three numbers pointing at
+words in the game's lists (the pirate name shown in place of a hidden
+nickname); the flag picked from a list (a decoration, not a
+location); boss scores; a six-character crew code shared outside the game or
+through an invitation link (a crew holds up to 20 players, who see each other's
+names, ships and match results; there is <strong>no messaging</strong>); ship
+part numbers and chosen reinforcements; matches between crew members (won or
+lost, stars, duration, day); a progress log, one line of game numbers and words
+per game (level, duration, right and wrong answers, answer time, outcome, gold
+and experience earned, missed facts such as "7x8", language and game version),
+with no text written by the player; and a timestamp and signature used only to
+reject forged requests.</p>
+<p>This data is used <strong>solely</strong> to run the leaderboards and crews and
+to improve the game. It is never sold, shared, or used for advertising. The
+server is hosted by <strong>Cloudflare</strong>, which sees the device's IP
+address to route each exchange and limit abuse; the game does not store it.</p>
 
-<h2>Reporting a problem — during the testing phase</h2>
-<p>During the closed testing phase, an "✉" button sends a report
-to the author. It contains four checkboxes ("Bug", "Could be better", "Idea", "Something else"), a <strong>picture of the
-screen</strong> taken at the moment of the tap, the technical context (screen,
-level, version, language, device model, last engine warning) and, optionally,
-<strong>text written by the person</strong>.</p>
-<p>That text is the only written content the app transmits. It goes
-<strong>to the author alone</strong>: it is never shown to another player, and
-there is no thread, no public profile, and no recipient other than the author. A
-warning is displayed above the field: "don't write your name or address".</p>
-<p><strong>This button will be removed at the end of the testing phase</strong>,
-and with it any way of typing text in the app.</p>
-<p>A report is only sent if the person taps "Send". Without that tap, nothing
-leaves the device.</p>
+<h2>Reporting a problem or a nickname</h2>
+<p>An "✉" button sends a report: one of four boxes ("Bug", "Could be better",
+"Idea", "Something else"), a <strong>picture of the game screen</strong> taken at
+the moment of the tap, and the technical context (screen, level, version,
+language, device model, last engine warning). No text can be typed in it.</p>
+<p>Reporting another player's nickname sends that player's identifier and the
+nickname shown, nothing else. A reported nickname found inappropriate is erased.</p>
+<p>A report is only sent if the person taps "Send".</p>
 
 <h2 id="erasing">Erasing your data</h2>
-<p>"New pirate" in the game draws a fresh identifier and orphans the old
-leaderboard entry; uninstalling the app erases everything stored on the device.</p>
+<p>Uninstalling the app erases everything stored on the device. "New pirate" in
+the game draws a fresh identifier; the old entry is no longer linked to the
+device but stays on the server until a deletion request.</p>
 <p><strong>Requesting deletion in writing.</strong> Write to
-<code>contact@grignottegames.com</code> quoting the <strong>pirate name</strong>
-shown in the game. We then delete, <strong>within 30 days</strong>, everything the
-server holds for that player: their leaderboard entry, their progress-log rows, and
-their reports together with the screenshots.</p>
-<p><strong>What is kept, and for how long.</strong> Until such a request is made,
-those rows stay on the server: they are the memory of the leaderboard and of the
-measurement. They contain no name, no address, no age and no location — only a
-randomly drawn identifier. Nothing is passed on to a third party.</p>
+<code>contact@grignottegames.com</code> quoting the <strong>nickname</strong>
+shown in the game. We then delete, <strong>within 30 days</strong>,
+everything the server holds for that player: leaderboard entry, scores, crew,
+matches, progress-log rows, and reports with their screenshots.</p>
+<p><strong>What is kept.</strong> Until such a request is made, those rows stay
+on the server: they are the memory of the leaderboards and of the measurement.
+Matches older than 90 days are deleted automatically.</p>
 
 <h2>Children</h2>
-<p>This app is directed to children. It has no player-to-player communication, no advertising and no purchases. The only text a person can write is the report described above: it goes to the author alone, is never shown to anyone else, and will be removed at the end of the testing phase.
-The online leaderboard switch is intended to be operated by a parent.</p>
+<p>This app is directed to children. It contains no advertising and no
+messaging. The only exchanges between players are the leaderboards, crews formed
+by code and their matches, where everyone sees only nicknames and results. Purchases go through the store and its parental controls.
+The "Online and contact" switch is intended to be operated by a parent.</p>
 
 <h2>Contact</h2>
 <p><code>contact@grignottegames.com</code></p>
