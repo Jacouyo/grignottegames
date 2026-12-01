@@ -3,36 +3,86 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Grignotte Games</title>
-<style>
-  :root { --encre:#14161a; --vert:#a4d21c; --gris:#5c6470; --fond:#ffffff; }
-  @media (prefers-color-scheme: dark) {
-    :root { --encre:#f2f4f6; --gris:#9aa3af; --fond:#14161a; }
-  }
-  * { box-sizing:border-box; }
-  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
-         background:var(--fond); color:var(--encre); padding:32px;
-         font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  main { max-width:560px; text-align:center; }
-  picture, img { display:block; width:100%; max-width:440px; height:auto; margin:0 auto; }
-  nav { margin-top:40px; }
-  nav a { color:var(--encre); text-decoration:none; border-bottom:2px solid var(--vert);
-          padding-bottom:2px; margin:0 14px; display:inline-block; }
-  nav a:hover { color:var(--vert); }
-  footer { margin-top:56px; font-size:13px; color:var(--gris); }
-</style>
+<title>Grignotte Games : Pirate Zéro, jeu de tables de multiplication</title>
+<meta name="description" content="Studio indépendant français. Pirate Zéro, jeu de tables de multiplication et de calcul mental dès 7 ans, sans publicité : démo jouable sur Android.">
+<link rel="canonical" href="https://grignottegames.com/"><link rel="alternate" hreflang="fr" href="https://grignottegames.com/"><link rel="alternate" hreflang="en" href="https://grignottegames.com/en/"><link rel="alternate" hreflang="x-default" href="https://grignottegames.com/">
+<meta name="theme-color" content="#0c4f86">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Grignotte Games">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Grignotte Games : Pirate Zéro, jeu de tables de multiplication">
+<meta property="og:description" content="Studio indépendant français. Pirate Zéro, jeu de tables de multiplication et de calcul mental dès 7 ans, sans publicité : démo jouable sur Android.">
+<meta property="og:url" content="https://grignottegames.com/">
+<meta property="og:image" content="https://grignottegames.com/assets/img/partage-pirate-zero-fr.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Logo de Pirate Zéro sur une mer bleue">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Grignotte Games : Pirate Zéro, jeu de tables de multiplication">
+<meta name="twitter:description" content="Studio indépendant français. Pirate Zéro, jeu de tables de multiplication et de calcul mental dès 7 ans, sans publicité : démo jouable sur Android.">
+<meta name="twitter:image" content="https://grignottegames.com/assets/img/partage-pirate-zero-fr.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://grignottegames.com/#studio","name":"Grignotte Games","url":"https://grignottegames.com/","logo":"https://grignottegames.com/assets/img/grignotte-icone-512.png","email":"contact@grignottegames.com","description":"Studio indépendant français de jeux éducatifs, éditeur de Pirate Zéro.","areaServed":"Worldwide","sameAs":["https://www.youtube.com/@grignottegames","https://www.facebook.com/profile.php?id=61596833561681"]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Grignotte Games","url":"https://grignottegames.com/","inLanguage":["fr","en"],"publisher":{"@id":"https://grignottegames.com/#studio"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","@id":"https://grignottegames.com/pirate-zero/#jeu","name":"Pirate Zéro","alternateName":"Pirate Zero","url":"https://grignottegames.com/pirate-zero/","description":"Jeu de tables de multiplication et de calcul mental pour enfants dès 7 ans, en aventure de pirates. Divisions progressives, sans publicité ni abonnement : une démo jouable, puis un seul achat débloque tout le jeu.","operatingSystem":"Android","applicationCategory":"EducationalApplication","applicationSubCategory":"GameApplication","genre":["Jeu éducatif","Aventure","Mathématiques"],"educationalUse":"practice","teaches":["tables de multiplication","calcul mental","division"],"audience":{"@type":"PeopleAudience","suggestedMinAge":7},"typicalAgeRange":"7-","contentRating":"PEGI 7","installUrl":"https://play.google.com/store/apps/details?id=com.grignotte.piratezero","downloadUrl":"https://play.google.com/store/apps/details?id=com.grignotte.piratezero","sameAs":["https://play.google.com/store/apps/details?id=com.grignotte.piratezero"],"screenshot":["https://grignottegames.com/assets/img/capture-duel-fr-600.webp","https://grignottegames.com/assets/img/capture-boss-fr-600.webp","https://grignottegames.com/assets/img/capture-sauvages-fr-600.webp","https://grignottegames.com/assets/img/capture-carte-fr-600.webp","https://grignottegames.com/assets/img/capture-heros-fr-600.webp","https://grignottegames.com/assets/img/capture-parents-fr-600.webp","https://grignottegames.com/assets/img/capture-entrainement-fr-600.webp"],"image":"https://grignottegames.com/assets/img/partage-pirate-zero-fr.png","publisher":{"@id":"https://grignottegames.com/#studio"},"author":{"@id":"https://grignottegames.com/#studio"}}</script>
 </head>
 <body>
-<main>
-  <picture>
-    <source srcset="logo-sombre.png" media="(prefers-color-scheme: dark)">
-    <img src="logo.png" alt="Grignotte Games">
-  </picture>
-  <nav>
-    <a href="confidentialite.html">Politique de confidentialité</a>
-    <a href="mailto:contact@grignottegames.com">contact@grignottegames.com</a>
-  </nav>
-  <footer>Grignotte Games — France</footer>
+<a class="passer" href="#contenu">Aller au contenu</a><header class="entete"><div class="cadre"><a class="marque" href="/"><img src="/assets/img/grignotte-symbole-96.webp" srcset="/assets/img/grignotte-symbole-96.webp 96w, /assets/img/grignotte-symbole-192.webp 192w" sizes="44px" width="96" height="96" alt=""><span>Grignotte Games</span></a><a class="langue" href="/en/" hreflang="en" lang="en" aria-label="English version">EN</a><nav aria-label="Navigation principale"><ul class="nav"><li><a href="/pirate-zero/">Pirate Zéro</a></li><li><a href="/tables-de-multiplication/">Apprendre les tables</a></li><li><a href="/#studio">Le studio</a></li></ul></nav></div></header>
+<main id="contenu">
+
+<section class="hero"><div class="cadre">
+<div>
+<img src="/assets/img/pirate-zero-logo-fr-420.webp" srcset="/assets/img/pirate-zero-logo-fr-420.webp 420w, /assets/img/pirate-zero-logo-fr-840.webp 840w" sizes="(min-width: 860px) 380px, 80vw" width="420" height="249" alt="Pirate Zéro" class="logo-jeu" fetchpriority="high">
+<h1>Les tables de multiplication deviennent des boulets de canon</h1>
+<p><strong>Pirate Zéro</strong> est un jeu de tables de multiplication pour les enfants dès 7 ans : une vraie aventure de pirates où chaque calcul juste est un coup porté. Sans publicité, sans abonnement : une démo jouable pour essayer, puis un seul achat débloque tout.</p>
+<div class="actions"><a class="bouton bouton-play" href="https://play.google.com/store/apps/details?id=com.grignotte.piratezero&hl=fr" rel="noopener">Essayer la démo sur Google Play</a><a class="bouton bouton-clair" href="/pirate-zero/">Découvrir le jeu</a></div>
+<p class="mention">Version alpha, sur Android. Un jeu du studio indépendant Grignotte Games.</p>
+</div>
+<div class="panneau"><img src="/assets/img/moussaillon-480.webp" srcset="/assets/img/moussaillon-480.webp 480w, /assets/img/moussaillon-720.webp 720w, /assets/img/moussaillon-960.webp 960w" sizes="(min-width: 860px) 440px, 92vw" width="480" height="720" alt="Le moussaillon de Pirate Zéro, sabre de bois levé, debout dans sa barque sur une mer agitée."></div>
+</div></section>
+
+<section class="section"><div class="cadre">
+<h2>Un vrai jeu, dont les commandes sont les tables</h2>
+<p class="chapo">Le pirate d'en face n'attend pas : chaque bonne réponse est un coup de sabre. Un enfant qui n'aime pas les tables les pratique sans s'en rendre compte, parce qu'il veut gagner son duel.</p>
+<ul class="captures"><li><figure><img src="/assets/img/capture-duel-fr-300.webp" srcset="/assets/img/capture-duel-fr-300.webp 300w, /assets/img/capture-duel-fr-600.webp 600w" sizes="(min-width: 1100px) 240px, 62vw" width="300" height="533" alt="Duel au sabre sur une plage entre le moussaillon et une pirate : le calcul 9 × 6 attend sa réponse au-dessus du pavé numérique." loading="lazy" decoding="async"><figcaption>Chaque bonne réponse est un coup</figcaption></figure></li><li><figure><img src="/assets/img/capture-boss-fr-300.webp" srcset="/assets/img/capture-boss-fr-300.webp 300w, /assets/img/capture-boss-fr-600.webp 600w" sizes="(min-width: 1100px) 240px, 62vw" width="300" height="533" alt="Combat contre le boss Jack la Pince, un crabe géant, sur une plage : le moussaillon lui lance des galets." loading="lazy" decoding="async"><figcaption>Des boss qu&#x27;on n&#x27;oublie pas</figcaption></figure></li><li><figure><img src="/assets/img/capture-sauvages-fr-300.webp" srcset="/assets/img/capture-sauvages-fr-300.webp 300w, /assets/img/capture-sauvages-fr-600.webp 600w" sizes="(min-width: 1100px) 240px, 62vw" width="300" height="533" alt="En mer, le navire du joueur affronte un navire ennemi ; le calcul 2 × 10 s&#x27;affiche et les réponses flottent sur l&#x27;eau." loading="lazy" decoding="async"><figcaption>La mer est à toi</figcaption></figure></li><li><figure><img src="/assets/img/capture-parents-fr-300.webp" srcset="/assets/img/capture-parents-fr-300.webp 300w, /assets/img/capture-parents-fr-600.webp 600w" sizes="(min-width: 1100px) 240px, 62vw" width="300" height="533" alt="La page des progrès : chaque table de ×1 à ×12 avec ses calculs acquis, et le temps de jeu de la semaine." loading="lazy" decoding="async"><figcaption>Tu vois où il en est</figcaption></figure></li></ul>
+<p><a href="/pirate-zero/">Voir toutes les captures et les réponses aux questions des parents</a></p>
+</div></section>
+
+<section class="section bande"><div class="cadre">
+<h2>Apprendre les tables de multiplication</h2>
+<p class="chapo">Des astuces table par table et de petits entraînements à faire directement sur la page, sans compte et sans rien installer.</p>
+<ul class="guides"><li><a href="/tables-de-multiplication/ordre-apprentissage/"><span class="num" aria-hidden="true">1→9</span><span><strong>Dans quel ordre apprendre les tables</strong><span class="desc">L'ordre qui rend chaque table plus courte que la précédente.</span></span></a></li><li><a href="/tables-de-multiplication/tables-de-2-3-4-5/"><span class="num" aria-hidden="true">×2</span><span><strong>Astuces pour les tables de 2, 3, 4 et 5</strong><span class="desc">Doubles, double du double, et la moitié de la table de 10.</span></span></a></li><li><a href="/tables-de-multiplication/tables-de-6-7-8/"><span class="num" aria-hidden="true">×7</span><span><strong>Astuces pour les tables de 6, 7 et 8</strong><span class="desc">Les calculs qui résistent le plus, et comment les décrocher.</span></span></a></li><li><a href="/tables-de-multiplication/table-de-9-doigts/"><span class="num" aria-hidden="true">×9</span><span><strong>La table de 9 sur les doigts</strong><span class="desc">La méthode des doigts pliés, à essayer en direct.</span></span></a></li><li><a href="/tables-de-multiplication/table-de-pythagore/"><span class="num" aria-hidden="true">36</span><span><strong>La table de Pythagore : 36 calculs à retenir</strong><span class="desc">Pourquoi il n'y a pas 81 calculs à apprendre.</span></span></a></li><li><a href="/tables-de-multiplication/des-tables-aux-divisions/"><span class="num op" aria-hidden="true">÷</span><span><strong>Des tables aux divisions</strong><span class="desc">Chaque division se cache dans une table de multiplication.</span></span></a></li><li><a href="/tables-de-multiplication/reviser-ce1-ce2-cm1/"><span class="num" aria-hidden="true">CE2</span><span><strong>Réviser les tables en CE1, CE2 et CM1</strong><span class="desc">Ce que l'on travaille à chaque niveau, et comment s'y prendre.</span></span></a></li><li><a href="/tables-de-multiplication/aider-son-enfant/"><span class="num op" aria-hidden="true">+</span><span><strong>Aider son enfant sans s'énerver</strong><span class="desc">Des séances courtes, des erreurs qui ne sont pas des fautes.</span></span></a></li><li><a href="/tables-de-multiplication/jeux-pour-reviser/"><span class="num" aria-hidden="true">8</span><span><strong>8 jeux pour réviser sans cahier</strong><span class="desc">Cartes, dés, voiture : réviser sans en avoir l'air.</span></span></a></li></ul>
+</div></section>
+
+<section class="section" id="studio"><div class="cadre studio">
+<div class="prose">
+<h2>Le studio</h2>
+<p>Grignotte Games est un petit studio indépendant installé en France. J'ai créé Pirate Zéro parce que mon fils rechignait à apprendre ses tables de multiplication, et qu'aucun jeu éducatif ne me convenait : pas assez amusants, pas assez éducatifs, ou remplis de publicités qui coupent le jeu à tout bout de champ. L'univers du jeu, c'est lui qui l'a imaginé.</p>
+<p>Ce que le studio s'engage à tenir :</p>
+<ul class="engagements">
+<li>Pas de publicité, jamais.</li>
+<li>Pas d'abonnement, pas de vies à attendre, pas de compte à rebours pour rejouer.</li>
+<li>Aucun prénom, aucun âge, aucune position ne quitte le téléphone.</li>
+<li>Aucun message entre joueurs : impossible de parler à un inconnu.</li>
+</ul>
+<p>Une question de parent ou d'enseignant, une remarque sur le jeu : écrivez à <span class="courriel">contact@grignottegames.com</span>.</p>
+</div>
+<div><img src="/assets/img/grignotte-lockup-440.webp" srcset="/assets/img/grignotte-lockup-440.webp 440w, /assets/img/grignotte-lockup-880.webp 880w" sizes="(min-width: 860px) 300px, 360px" width="440" height="262" alt="Grignotte Games" class="lockup" loading="lazy" decoding="async"></div>
+</div></section>
 </main>
+<footer class="pied"><div class="cadre">
+<div><img src="/assets/img/grignotte-symbole-96.webp" srcset="/assets/img/grignotte-symbole-96.webp 96w, /assets/img/grignotte-symbole-192.webp 192w" sizes="56px" width="96" height="96" alt="" loading="lazy" decoding="async"><h2>Grignotte Games</h2>
+<p>Studio indépendant de jeux éducatifs, en France.</p>
+<p>Écrire au studio : <span class="courriel">contact@grignottegames.com</span></p></div>
+<div><h2>Pirate Zéro</h2><ul>
+<li><a href="/pirate-zero/">Le jeu et les questions des parents</a></li>
+<li><a href="https://play.google.com/store/apps/details?id=com.grignotte.piratezero&hl=fr" rel="noopener">Pirate Zéro sur Google Play</a></li>
+<li><a href="/confidentialite.html">Politique de confidentialité</a></li>
+<li><a href="/en/" hreflang="en" lang="en">English</a></li></ul></div>
+<div><h2>Les tables</h2><ul><li><a href="/tables-de-multiplication/">Apprendre les tables de multiplication</a></li><li><a href="/tables-de-multiplication/ordre-apprentissage/">Dans quel ordre les apprendre</a></li><li><a href="/tables-de-multiplication/table-de-9-doigts/">La table de 9 sur les doigts</a></li><li><a href="/tables-de-multiplication/des-tables-aux-divisions/">Des tables aux divisions</a></li><li><a href="/tables-de-multiplication/aider-son-enfant/">Aider son enfant sans s'énerver</a></li></ul></div>
+<p class="bas">© 2026 Grignotte Games. Pirate Zéro est un jeu de Grignotte Games.</p>
+</div></footer>
+
 </body>
 </html>
