@@ -1,0 +1,28 @@
+# Grignotte Games
+
+> Grignotte Games est un studio indépendant de jeux éducatifs, en France. Son jeu, Pirate Zéro (Pirate Zero en anglais), est un jeu Android de tables de multiplication pour les enfants dès 7 ans, sans publicité ni abonnement : une démo jouable pour essayer, puis un seul achat débloque tout le jeu.
+
+Grignotte Games is an independent studio making educational games, based in France. Its game, Pirate Zero, is an Android multiplication game for kids aged 7 and up, with no ads and no subscription: a playable demo, then a single purchase unlocks the whole game.
+
+## Pirate Zéro en bref
+
+- Jeu éducatif d'aventure de pirates : chaque bonne réponse est un coup de sabre dans un duel. Cent niveaux, des mers à traverser, un équipement à collectionner.
+- Apprend les tables de multiplication et le calcul mental ; les divisions arrivent petit à petit, comme des tables à l'envers (56 ÷ 8 dans la table de 8).
+- S'adapte seul : un calcul raté revient plus souvent, un calcul su qui s'oublie revient au bon moment.
+- Un carnet montre aux parents les progrès table par table, sans note ni comparaison.
+- Pour les 7 à 10 ans (CE1 au CM2) ; les Mers Sauvages, mode plus difficile, pour les 10 ans et plus. Classé PEGI 7.
+- Pas de publicité, pas d'abonnement, pas de vies à attendre, aucun message entre joueurs. Aucun prénom, âge ni position ne quitte le téléphone.
+- Version alpha, sur Android (Google Play). En français, en anglais et dans trente autres langues.
+
+## Pages
+
+- [Pirate Zéro (français)](https://grignottegames.com/pirate-zero/) : présentation, captures, questions fréquentes des parents.
+- [Pirate Zero (English)](https://grignottegames.com/en/pirate-zero/): overview, screenshots, parents' questions.
+- [Apprendre les tables de multiplication](https://grignottegames.com/tables-de-multiplication/) : guides et entraînements interactifs (ordre d'apprentissage, astuces des tables de 2 à 9, table de 9 sur les doigts, table de Pythagore, divisions, CE1-CE2-CM1, aider son enfant, jeux).
+- [Learning the times tables](https://grignottegames.com/en/times-tables/): guides and interactive practice in English.
+- [Politique de confidentialité / Privacy policy](https://grignottegames.com/confidentialite.html)
+
+## Liens
+
+- Google Play : https://play.google.com/store/apps/details?id=com.grignotte.piratezero
+- Contact : contact@grignottegames.com
