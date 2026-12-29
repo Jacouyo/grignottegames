@@ -15,7 +15,6 @@ Grignotte Games is an independent studio from France making educational games. I
 - Démo jouable : les deux premières mers (24 niveaux). Un seul achat débloque le jeu complet.
 - Version alpha, sur Android (Google Play). Version iPhone en test.
 - Langues : français, anglais et trente autres langues.
-- Classification du contenu : PEGI 7 en Europe, Teen (ESRB) aux États-Unis.
 
 ## Pages
 
